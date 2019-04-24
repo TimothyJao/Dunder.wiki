@@ -25,3 +25,28 @@
 | id        | int       | not null |
 | server_id | int       | not null |
 | title     | string    | not null |
+
+## `User_Server`
+| Col Name  | data type | details  |
+|-----------|-----------|----------|
+| id        | int       | not null |
+| user_id   | int       | not null |
+| server_id | string    | not null |
+
+## `Private Messages`
+| Col Name | data type | details  |
+|----------|-----------|----------|
+| id       | int       | not null |
+| user_id  | int       | not null |
+| user_id  | string    | not null |
+
+## `User_Channel`
+| Col Name   | data type | details  |
+|------------|-----------|----------|
+| id         | int       | not null |
+| user_id    | int       | not null |
+| channel_id | string    | not null |
+
+
+
+
