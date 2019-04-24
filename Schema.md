@@ -1,4 +1,4 @@
-| ## Users           |           |                  |
+ ## Users        
 |-----------------|-----------|------------------|
 | Col Name        | data type | details          |
 | id              | int       | not null         |
