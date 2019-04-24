@@ -19,3 +19,9 @@
 | url        | string    | not null |
 | time stamp | datetime  |          |
 
+## `Channel`
+| Col Name  | data type | details  |
+|-----------|-----------|----------|
+| id        | int       | not null |
+| server_id | int       | not null |
+| title     | string    | not null |
