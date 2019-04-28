@@ -11,7 +11,7 @@
 | email           | string    | unique           |
 | time stamp      | datetime  |                  |
 
-##Server
+## Server
 | Col Name   | data type | details        |
 |------------|-----------|----------------|
 | id         | int       | not null       |
@@ -22,7 +22,7 @@
 | private    | boolean   | default: false |
 | time stamp | datetime  |                |
 
-##Channel
+## Channel
 | Col Name   | data type | details  |
 |------------|-----------|----------|
 | id         | int       | not null |
@@ -30,7 +30,7 @@
 | name       | string    | not null |
 | time stamp | datetime  |          |
 
-##Private Messages
+## Private Messages
 | Col Name   | data type | details          |
 |------------|-----------|------------------|
 | id         | int       | not null         |
@@ -39,7 +39,7 @@
 | server_id  | int       | not null         |
 | time stamp | datetime  |                  |
 
-##user_server
+## user_server
 | Col Name   | data type | details  |
 |------------|-----------|----------|
 | id         | int       | not null |
@@ -47,7 +47,7 @@
 | server_id  | id        | not null |
 | time stamp | datetime  |          |
 
-##user_channel
+## user_channel
 | Col Name   | data type | details  |
 |------------|-----------|----------|
 | id         | int       | not null |
