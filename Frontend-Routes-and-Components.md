@@ -17,14 +17,14 @@ The following routes, defined in `App`, will render components after both the `s
     * SessionForm
 * `/SignUp`
     * SessionForm
-* `/servers/:serverId (not private)
+* `/servers/:serverId` (not private)
     * `Side nav-bar`
         * contains all the user's servers
     * `Content`
         * automatically directs to 'general' channel
         * contains list of channels
         * contains chat logs of 'general' channel
-* `/servers/:serverId (private)
+* `/servers/:serverId` (private)
     * `Side nav-bar`
         * contains all the user's servers
     * `Content`
