@@ -1,4 +1,4 @@
-# Erised
+# Erised Proposal
 
 * [[MVP List|MVP List]]
 * [[Database Schema|Database Schema]]
