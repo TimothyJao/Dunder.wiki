@@ -4,9 +4,7 @@
 | id              | int       | not null, primary key    |
 | username        | string    | not null, unique, indexed|
 | password_digest | string    | not null                 |
-| session_token   | string    | not null, unique, indexed| 
-| online          | boolean   | default: false           |
-| email           | string    | not null, unique         |
+| session_token   | string    | not null, unique, indexed|
 | time stamp      | datetime  |                          |
 * index on `username, unique: true`
 * index on `session_token, unique: true`
