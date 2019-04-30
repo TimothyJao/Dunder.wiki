@@ -1,5 +1,7 @@
 # Erised Proposal
 
+Welcome to Erised, your newest chat service!
+
 [Live Demo!](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
 
 * [[MVP List|MVP List]]
