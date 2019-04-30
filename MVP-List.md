@@ -2,7 +2,7 @@
 
 Erised, a Discord clone, is a chatting application that allows user to talk to friends and strangers about anything they want using themed channels and servers
 
-### **1. Hosing on Heroku (4/30/2019)**
+### **1. Hosting on Heroku (4/30/2019)**
 
 ### **2. Creating an account, login and guest/demo login (5/1/2019, 2 Days)**
 * Users can sign up, sign in, and log out
@@ -28,3 +28,5 @@ Erised, a Discord clone, is a chatting application that allows user to talk to f
 * Users can private message other users
 * Creates a private server that only people that initially were added can see
 * This server has no channels
+
+### **7. Production README (5/10/2019)**
