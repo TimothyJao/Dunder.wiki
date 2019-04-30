@@ -1,5 +1,7 @@
 # Erised Proposal
 
+[Live Demo!](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+
 * [[MVP List|MVP List]]
 * [[Database Schema|Database Schema]]
 * [[Frontend Routes and Components|Frontend Routes and Components]]
