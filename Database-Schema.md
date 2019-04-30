@@ -15,7 +15,6 @@
 | id         | int       | not null, primary key         |
 | owner_id   | int       | not null, indexed, foreign key|
 | name       | string    | not null, indexed             |
-| url        | string    | not null, unique              |
 | time stamp | datetime  |                               |
 * index on `ownerId`
 * index on `name`
