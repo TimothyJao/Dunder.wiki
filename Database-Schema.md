@@ -6,7 +6,6 @@
 | password_digest | string    | not null                 |
 | session_token   | string    | not null, unique, indexed| 
 | online          | boolean   | default: false           |
-| profile_pic     | string    |                          |
 | email           | string    | not null, unique         |
 | time stamp      | datetime  |                          |
 * index on `username, unique: true`
@@ -19,18 +18,16 @@
 | owner_id   | int       | not null, indexed, foreign key|
 | name       | string    | not null, indexed             |
 | url        | string    | not null, unique              |
-| server_pic | string    |                               |
-| private    | boolean   | default: false                |
 | time stamp | datetime  |                               |
 * index on `ownerId`
 * index on `name`
 * `owner_id` references `users`
 
 ## `channels`
-| `col_name` |`data_type`| `details`    |
+| `col_name` |`data_type`| `details`             |
 |------------|-----------|-----------------------|
 | id         | int       | not null, primary key |
-| server_id  | int       | not null, foreign key |
+| server_id  | int       | foreign key           |
 | name       | string    | not null              |
 | time stamp | datetime  |                       |
 * `server_id` references `servers`
