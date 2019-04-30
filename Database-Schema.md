@@ -1,56 +1,55 @@
 ## `users`
-| Col Name        | data type | details          |
-|-----------------|-----------|------------------|
-| id              | int       | not null, unique |
-| username        | string    | not null, unique |
-| password digest | string    | not null         |
-| session token   | string    | not null, unique |
-| online          | boolean   | default: false   |
-| profile_pic     | string    |                  |
-| channel_id      | int       |                  |
-| email           | string    | unique           |
-| time stamp      | datetime  |                  |
+| Col Name        | data type | details                               |
+|-----------------|-----------|---------------------------------------|
+| id              | int       | not null, unique, indexed, primary key|
+| username        | string    | not null, unique, indexed             |
+| password digest | string    | not null                              |
+| session token   | string    | not null, unique                      | 
+| online          | boolean   | default: false                        |
+| profile_pic     | string    |                                       |
+| email           | string    | not null, unique                      |
+| time stamp      | datetime  |                                       |
 
 ## `servers`
-| Col Name   | data type | details        |
-|------------|-----------|----------------|
-| id         | int       | not null       |
-| owner_id   | int       | not null       |
-| name       | string    | not null       |
-| url        | string    | not null       |
-| server_pic | string    |                |
-| private    | boolean   | default: false |
-| time stamp | datetime  |                |
+| Col Name   | data type | details                       |
+|------------|-----------|-------------------------------|
+| id         | int       | not null, indexed, primary key|
+| owner_id   | int       | not null, foreign key         |
+| name       | string    | not null, indexed             |
+| url        | string    | not null, unique              |
+| server_pic | string    |                               |
+| private    | boolean   | default: false                |
+| time stamp | datetime  |                               |
 
 ## `channels`
-| Col Name   | data type | details  |
-|------------|-----------|----------|
-| id         | int       | not null |
-| server_id  | int       | not null |
-| name       | string    | not null |
-| time stamp | datetime  |          |
+| Col Name   | data type | details               |
+|------------|-----------|-----------------------|
+| id         | int       | not null, primary key |
+| server_id  | int       | not null, foreign key |
+| name       | string    | not null              |
+| time stamp | datetime  |                       |
 
 ## `messages`
-| Col Name   | data type | details          |
-|------------|-----------|------------------|
-| id         | int       | not null         |
-| sender_id  | string    | not null, unique |
-| message    | string    | not null         |
-| server_id  | int       | not null         |
-| time stamp | datetime  |                  |
+| Col Name   | data type | details              |
+|------------|-----------|----------------------|
+| id         | int       | not null, primary key|
+| sender_id  | string    | not null, foreign key|
+| message    | string    | not null             |
+| channel_id | int       | not null, foreign key|
+| time stamp | datetime  |                      |
 
 ## `user_in_servers`
-| Col Name   | data type | details  |
-|------------|-----------|----------|
-| id         | int       | not null |
-| user_id    | int       | not null |
-| server_id  | id        | not null |
-| time stamp | datetime  |          |
+| Col Name   | data type | details               |
+|------------|-----------|-----------------------|
+| id         | int       | not null, primary key |
+| user_id    | int       | not null, foreign key |
+| server_id  | id        | not null, foreign key |
+| time stamp | datetime  |                       |
 
 ## `user_in_channels`
-| Col Name   | data type | details  |
-|------------|-----------|----------|
-| id         | int       | not null |
-| user_id    | int       | not null |
-| channel_id | id        | not null |
-| time stamp | datetime  |          |
+| Col Name   | data type | details               |
+|------------|-----------|-----------------------|
+| id         | int       | not null, primary key |
+| user_id    | int       | not null, foreign key |
+| channel_id | id        | not null, foreign key |
+| time stamp | datetime  |                       |
