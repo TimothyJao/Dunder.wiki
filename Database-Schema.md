@@ -40,7 +40,7 @@
 * `sender_id` references `users`
 * `channel_id` references `channels`
 
-## `user_in_servers`
+## `user_servers`
 | `col_name` |`data_type`| `details`             |
 |------------|-----------|-----------------------|
 | id         | int       | not null, primary key |
@@ -51,7 +51,7 @@
 * `user_id` references `users`
 * `server_id` references `servers`
 
-## `user_in_channels`
+## `user_channels`
 | `col_name` |`data_type` | `details`            |
 |------------|-----------|-----------------------|
 | id         | int       | not null, primary key |
