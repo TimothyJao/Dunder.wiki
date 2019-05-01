@@ -33,8 +33,8 @@
 | `col_name` |`data_type` | `details`           |
 |------------|-----------|----------------------|
 | id         | int       | not null, primary key|
-| sender_id  | string    | not null, foreign key|
-| message    | string    | not null             |
+| sender_id  | int       | not null, foreign key|
+| message    | text      | not null             |
 | channel_id | int       | not null, foreign key|
 | time stamp | datetime  |                      |
 * `sender_id` references `users`
