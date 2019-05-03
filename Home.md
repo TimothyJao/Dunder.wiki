@@ -2,7 +2,7 @@
 
 Welcome to Erised, your newest chat service!
 
-[Live Demo!](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[Live Demo!](https://erised-app.herokuapp.com/#/)
 
 * [[MVP List|MVP List]]
 * [[Database Schema|Database Schema]]
