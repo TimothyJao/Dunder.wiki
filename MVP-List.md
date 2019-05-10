@@ -1,6 +1,6 @@
 # MVP List
 
-Erised, a Discord clone, is a chatting application that allows user to talk to friends and strangers about anything they want using themed channels and servers
+Erised, a Discord clone, is a chatting application that allows a user to talk to friends and strangers about anything they want using themed channels and servers
 
 ### **1. Hosting on Heroku (4/30/2019)**
 
